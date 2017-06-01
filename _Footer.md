@@ -1,0 +1,1 @@
+[Мокапы](https://www.dropbox.com/s/12sc9a74o6dzm48/iOS%20test%20app%20mockups.pdf?dl=0)
